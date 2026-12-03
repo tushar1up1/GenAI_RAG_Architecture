@@ -9,7 +9,7 @@ import argparse
 from config import LLM_MODEL
 from rag import GardenRetriever, build_chain, get_embeddings, get_llm
 from huggingface_hub import login
-login(token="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")
+login(token="XXXXXX")
 
 
 
