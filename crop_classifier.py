@@ -12,7 +12,7 @@ from xgboost import XGBClassifier
 # Load training data
 # ---------------------------
 
-train_file = "training_data.csv"
+train_file = ".\data\training_data.csv"
 
 df = pd.read_csv(train_file)
 
