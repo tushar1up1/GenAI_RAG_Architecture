@@ -21,4 +21,4 @@ for q in questions:
         rows.append({"question": q, "model": m, "seconds": round(time.time() - t, 1),
                      "n_cited": len(cited), "bad_cites": len(cited - ids),
                      "has_think_tags": "<think>" in ans, "answer": ans})
-pd.DataFrame(rows).to_csv("llm_compare.csv", index=False)
+pd.DataFrame(rows).to_csv("./data/llm_compare.csv", index=False)

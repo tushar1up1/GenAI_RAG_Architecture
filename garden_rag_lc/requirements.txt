@@ -8,3 +8,6 @@ lancedb
 tantivy
 pandas
 pyarrow
+xgboost
+nltk
+emoji

@@ -12,7 +12,7 @@ from xgboost import XGBClassifier
 # Load training data
 # ---------------------------
 
-train_file = ".\data\training_data.csv"
+train_file = "./data/training_data.csv"
 
 df = pd.read_csv(train_file)
 
@@ -94,14 +94,14 @@ def predict_crop(text):
 
 # Load posts needing classification
 
-posts_df = pd.read_csv("cleaned_posts.csv")
+posts_df = pd.read_csv("./data/cleaned_posts.csv")
 
 posts_df["crop"] = posts_df["post"].astype(str).apply(
     predict_crop
 )
 
 posts_df.to_csv(
-    "categorical_label.csv",
+    "./data/categorical_label.csv",
     index=False
 )
 
