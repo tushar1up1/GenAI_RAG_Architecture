@@ -16,7 +16,7 @@ CSV columns: post, comments, date, crop, disease  (aliases accepted: text, times
     $env:DB_DIR="db_base"; python ask.py "..." --no-llm            # inspect retrieval only
     $env:DB_DIR="db_base"; python evaluate.py questions.csv --k 3   # retrieval hit-rate (question,crop,disease)
 
-python llm_compare.py questions.csv 
+    python llm_compare.py questions.csv 
 
 Settings (models, chunk size) are in config.py
 
